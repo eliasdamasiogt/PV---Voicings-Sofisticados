@@ -268,6 +268,12 @@ footer{padding:40px 0;text-align:center;color:#5a626c;font-size:13px;border-top:
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px;background:rgba(7,8,10,.92);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(120%);transition:transform .3s ease}
 .sticky.show{transform:translateY(0)}
 .sticky a{display:block;background:linear-gradient(135deg,var(--green),var(--green2));border-radius:12px;padding:18px;text-align:center;font-family:'Oswald';font-weight:700;font-size:20px;color:#fff;text-decoration:none;text-transform:uppercase}
+.wa{text-decoration:none;transition:transform .2s ease,border-color .2s ease}
+.wa:hover{transform:translateY(-2px);border-color:rgba(63,184,131,.6)}
+.wafab{position:fixed;right:18px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.35);transition:transform .2s ease,box-shadow .2s ease,bottom .3s ease}
+.wafab:hover{transform:scale(1.06);box-shadow:0 6px 18px rgba(37,211,102,.4)}
+.wafab svg{width:32px;height:32px}
+.wafab.lift{bottom:96px}
 
 @media(min-width:760px){
   .ab{grid-template-columns:1fr 1fr}
@@ -284,7 +290,6 @@ footer{padding:40px 0;text-align:center;color:#5a626c;font-size:13px;border-top:
 <header class="hero">
   <div class="wrap">
     <div class="brand"><span class="v">VOICINGS</span><span class="s">SOFISTICADOS</span></div>
-    <div class="hero-mock"><img src="hero-mockup.png" alt="Biblioteca de Voicings Sofisticados — ebook, tablet e celular"></div>
     <p class="hero-lead">Essa é a forma mais rápida de sair de um som básico e <b>tocar guitarra com identidade</b> no louvor</p>
     <p class="hero-sub">Existe um jeito simples de transformar qualquer acorde comum em um som mais bonito, mais cheio e mais profissional… mesmo que você não entenda quase nada de teoria.</p>
     <div class="proof">
@@ -536,7 +541,7 @@ footer{padding:40px 0;text-align:center;color:#5a626c;font-size:13px;border-top:
       <div class="fq"><div class="q"><span class="n">04</span><span class="qt">O acesso é vitalício?</span></div><div class="a">Sim. Pague uma vez e acesse para sempre, incluindo atualizações futuras.</div></div>
       <div class="fq"><div class="q"><span class="n">05</span><span class="qt">Como recebo o produto?</span></div><div class="a">Acesso imediato após a compra via Ticto. Funciona em celular, tablet e computador.</div></div>
     </div>
-    <div class="wa"><span class="em">💬</span><div><div class="t">Ainda tem dúvida?</div><div class="s">Suporte direto no WhatsApp · resposta em até 24h</div></div></div>
+    <a class="wa" href="https://wa.me/5531975086682?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20Biblioteca%20de%20Voicings%20Sofisticados" target="_blank" rel="noopener"><span class="em">💬</span><div><div class="t">Ainda tem dúvida?</div><div class="s">Suporte direto no WhatsApp · resposta em até 24h</div></div></a>
   </div>
 </section>
 
@@ -558,6 +563,11 @@ footer{padding:40px 0;text-align:center;color:#5a626c;font-size:13px;border-top:
   <div class="wrap">VOICINGS SOFISTICADOS · Escola da Harmonia · Todos os direitos reservados</div>
 </footer>
 
+<!-- botão flutuante WhatsApp -->
+<a class="wafab" id="wafab" href="https://wa.me/5531975086682?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20Biblioteca%20de%20Voicings%20Sofisticados" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.885-9.885 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.358.101 11.892c0 2.096.549 4.142 1.595 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.582 0 11.943-5.359 11.945-11.893a11.821 11.821 0 00-3.418-8.452z"/></svg>
+</a>
+
 <!-- sticky mobile CTA -->
 <div class="sticky" id="sticky"><a href="https://checkout.ticto.app/OD5364D26" id="ctaSticky">Garantir por R$ 47 →</a></div>
 
@@ -565,10 +575,13 @@ footer{padding:40px 0;text-align:center;color:#5a626c;font-size:13px;border-top:
 // sticky CTA aparece depois do hero
 (function(){
   var s=document.getElementById('sticky');
+  var fab=document.getElementById('wafab');
   var hero=document.querySelector('.hero');
   if(!s||!hero)return;
   var io=new IntersectionObserver(function(e){
-    s.classList.toggle('show', !e[0].isIntersecting);
+    var show=!e[0].isIntersecting;
+    s.classList.toggle('show', show);
+    if(fab)fab.classList.toggle('lift', show);
   },{threshold:0});
   io.observe(hero);
 })();
